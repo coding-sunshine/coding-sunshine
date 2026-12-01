@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 200" role="img" aria-labelledby="t d">
+  <title id="t">What I do away from the keyboard</title>
+  <desc id="d">Six small drawings: the word Sanskrit in Devanagari, a sine curve, a bouncing ball, a library arch with shelves, an open book, and a line of music.</desc>
+  <style>
+    :root { --bg: #fbf7ef; --ink: #1c1917; --soft: #57534e; --line: #e2d9c8; --sun: #f5a524; --label: #a8500a; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #14110f; --ink: #f5f0e6; --soft: #b5ada0; --line: #2e2823; --sun: #f5a524; --label: #fbbf24; }
+    }
+    .sans { font-family: ui-sans-serif, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .serif { font-family: ui-serif, "New York", "Iowan Old Style", "Palatino Linotype", Georgia, serif; }
+    .card { fill: var(--bg); stroke: var(--line); }
+    .ink { fill: var(--ink); } .sun { fill: var(--sun); } .bgf { fill: var(--bg); }
+    .s-ink { fill: none; stroke: var(--ink); stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+    .s-line { fill: none; stroke: var(--line); stroke-width: 2; stroke-linecap: round; }
+    .s-sun { fill: none; stroke: var(--sun); stroke-width: 2.4; stroke-linecap: round; }
+    .cap { fill: var(--ink); font-size: 19px; font-weight: 600; }
+    .sub { fill: var(--soft); font-size: 13px; }
+    .label { fill: var(--label); font-size: 15px; font-weight: 600; letter-spacing: 2.6px; }
+    .name { fill: var(--ink); font-size: 50px; font-weight: 600; letter-spacing: -0.8px; }
+    .claim { fill: var(--ink); font-size: 21px; font-weight: 500; }
+    .facts { fill: var(--soft); font-size: 16px; }
+    .deva { fill: var(--ink); font-size: 31px; font-family: "Kohinoor Devanagari", "Devanagari Sangam MN", "Nirmala UI", "Noto Serif Devanagari", "Noto Sans Devanagari", serif; }
+  </style>
+  <g transform="translate(0 0)">
+    <rect class="card" x="1" y="1" width="178" height="198" rx="14"/>
+    <g transform="translate(0 -6)">
+      <text class="deva" x="90" y="94" text-anchor="middle">संस्कृतम्</text>
+      <path class="s-sun" d="M74 114H106"/></g>
+    <text class="serif cap" x="90" y="158" text-anchor="middle">Sanskrit</text>
+    <text class="sans sub" x="90" y="180" text-anchor="middle">study, and apps for it</text>
+  </g>
+  <g transform="translate(204 0)">
+    <rect class="card" x="1" y="1" width="178" height="198" rx="14"/>
+    <g transform="translate(0 -6)">
+      <path class="s-line" d="M30 40V128M26 84H156"/>
+      <path class="s-ink" d="M30 84C50 34 70 34 90 84S130 134 150 84"/>
+      <circle class="sun" cx="60" cy="46.5" r="5.5"/>
+      <circle class="ink" cx="120" cy="121.5" r="3.2"/></g>
+    <text class="serif cap" x="90" y="158" text-anchor="middle">Mathematics</text>
+    <text class="sans sub" x="90" y="180" text-anchor="middle">the degree</text>
+  </g>
+  <g transform="translate(408 0)">
+    <rect class="card" x="1" y="1" width="178" height="198" rx="14"/>
+    <g transform="translate(0 -6)">
+      <path class="s-line" d="M22 122H158"/>
+      <path class="s-line" stroke-dasharray="1 7" d="M24 52Q54 52 62 110Q101 -8 140 110"/>
+      <circle class="ink" cx="27" cy="52" r="8" opacity="0.22"/>
+      <circle class="ink" cx="52" cy="74" r="8" opacity="0.5"/>
+      <ellipse class="ink" cx="62" cy="115.5" rx="12" ry="6.5"/>
+      <circle class="sun" cx="101" cy="51" r="10"/>
+      <circle class="ink" cx="124.5" cy="74" r="8" opacity="0.5"/>
+      <circle class="ink" cx="140" cy="112" r="8" opacity="0.22"/></g>
+    <text class="serif cap" x="90" y="158" text-anchor="middle">Animation</text>
+    <text class="sans sub" x="90" y="180" text-anchor="middle">the diploma</text>
+  </g>
+  <g transform="translate(612 0)">
+    <rect class="card" x="1" y="1" width="178" height="198" rx="14"/>
+    <g transform="translate(0 -6)">
+      <path class="s-ink" d="M48 122V72A42 42 0 0 1 132 72V122"/>
+      <path class="s-line" d="M62 122V74A28 28 0 0 1 118 74V122M62 93H118"/>
+      <rect class="ink" x="68" y="74" width="5" height="18" rx="1"/><rect class="ink" x="75" y="78" width="5" height="14" rx="1"/><rect class="sun" x="82" y="72" width="6" height="20" rx="1"/><rect class="ink" x="90" y="76" width="5" height="16" rx="1"/><rect class="ink" x="97" y="74" width="5" height="18" rx="1"/><rect class="ink" x="104" y="79" width="5" height="13" rx="1"/><rect class="ink" x="68" y="101" width="6" height="19" rx="1"/><rect class="ink" x="76" y="104" width="5" height="16" rx="1"/><rect class="ink" x="83" y="100" width="5" height="20" rx="1"/><rect class="ink" x="96" y="103" width="6" height="17" rx="1"/><rect class="ink" x="104" y="100" width="5" height="20" rx="1"/>
+      <path class="s-ink" d="M38 122H142"/></g>
+    <text class="serif cap" x="90" y="158" text-anchor="middle">Libraries</text>
+    <text class="sans sub" x="90" y="180" text-anchor="middle">52, rebuilt in a browser</text>
+  </g>
+  <g transform="translate(816 0)">
+    <rect class="card" x="1" y="1" width="178" height="198" rx="14"/>
+    <g transform="translate(0 -6)">
+      <path class="s-ink" d="M90 62C76 50 54 50 38 56V114C54 108 76 108 90 120C104 108 126 108 142 114V56C126 50 104 50 90 62ZM90 62V120"/>
+      <path class="s-line" d="M50 68C60 65 70 66 79 71M50 80C60 77 70 78 79 83M50 92C60 89 70 90 79 95M101 71C110 66 120 65 130 68M101 83C110 78 120 77 130 80"/>
+      <path class="sun" d="M108 88h12v26l-6-5-6 5z"/></g>
+    <text class="serif cap" x="90" y="158" text-anchor="middle">Philosophy</text>
+    <text class="sans sub" x="90" y="180" text-anchor="middle">and books, no fixed shelf</text>
+  </g>
+  <g transform="translate(1020 0)">
+    <rect class="card" x="1" y="1" width="178" height="198" rx="14"/>
+    <g transform="translate(0 -6)">
+      <path class="s-line" d="M30 64H150M30 74H150M30 84H150M30 94H150M30 104H150"/>
+      <g class="ink"><ellipse cx="56" cy="99" rx="7.5" ry="5.5" transform="rotate(-20 56 99)"/><ellipse cx="88" cy="89" rx="7.5" ry="5.5" transform="rotate(-20 88 89)"/></g>
+      <ellipse class="sun" cx="122" cy="79" rx="7.5" ry="5.5" transform="rotate(-20 122 79)"/>
+      <path class="s-ink" d="M62.5 97V56M94.5 87V46M62.5 56L94.5 46M62.5 64L94.5 54"/>
+      <path class="s-sun" d="M128.5 77V40C134 46 140 48 139 58"/></g>
+    <text class="serif cap" x="90" y="158" text-anchor="middle">Music</text>
+    <text class="sans sub" x="90" y="180" text-anchor="middle">then languages and travel</text>
+  </g>
+</svg>

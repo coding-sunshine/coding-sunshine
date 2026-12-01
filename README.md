@@ -18,13 +18,19 @@ Most of my work sits in private client repositories, so the list above is the sm
 
 ## Away from the keyboard
 
-- For fun I'm rebuilding the world's great libraries in the browser, 52 of them. No client asked for it. It's called [wanderstacks](https://github.com/coding-sunshine/wanderstacks).
+<img src="assets/range.svg" width="100%" alt="Six small drawings: Sanskrit, mathematics, animation, libraries, philosophy and music">
+
 - I study Sanskrit and build apps for it.
 - I studied mathematics and trained in animation, and I still do both.
-- I read across philosophies without picking a side. The rest goes to music, languages and travel.
-- I have volunteered with Art of Living since 2012. Breathing exercises turn out to be useful during production incidents.
-- I taught children at an orphanage with YUVA Unstoppable. Nobody has asked me harder questions since.
-- A book club is coming soon.
+- I read philosophy from more than one tradition and haven't picked a side.
+- I read widely, with no fixed shelf. A book club is coming soon.
+- The rest goes to music, languages and travel.
+
+Most of that ends up in one place.
+
+<a href="https://wanderstacks.com"><img src="assets/wanderstacks.svg" width="100%" alt="wanderstacks, a side project: 52 of the world's great libraries, 42 standing and 10 lost, rebuilt in a browser. 134 public-domain books to read, 726 sourced facts, six halls in 360 degrees."></a>
+
+The site is [wanderstacks.com](https://wanderstacks.com) and the code is in [coding-sunshine/wanderstacks](https://github.com/coding-sunshine/wanderstacks).
 
 ## Contribution graph
 
