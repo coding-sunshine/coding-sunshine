@@ -26,7 +26,7 @@ Most of my work sits in private client repositories, so the list above is the sm
 - I read widely, with no fixed shelf. A book club is coming soon.
 - The rest goes to music, languages and travel.
 
-Most of that ends up in one place.
+Most of that meets in the same project.
 
 <a href="https://wanderstacks.com"><img src="assets/wanderstacks.svg" width="100%" alt="wanderstacks, a side project: 52 of the world's great libraries, 42 standing and 10 lost, rebuilt in a browser. 134 public-domain books to read, 726 sourced facts, six halls in 360 degrees."></a>
 
