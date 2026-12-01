@@ -11,7 +11,7 @@ Some people need sunshine to work. Mine sits on the keyboard. Sunshine is my cat
 <!-- recent starts -->
 | Project | What it is | Built with | Last push |
 | --- | --- | --- | --- |
-| [wanderstacks](https://github.com/coding-sunshine/wanderstacks) | Walk the world's great libraries, standing and lost: 52 libraries on a globe, 360° halls, 134 public-domain books and IIIF manuscripts, every fact sourced. | TypeScript | 2026-11-13 |
+| [wanderstacks](https://github.com/coding-sunshine/wanderstacks) | Walk the world's great libraries, standing and lost: 52 libraries on a globe, 360° halls, 134 public-domain books and IIIF manuscripts, every fact sourced. | TypeScript | 2026-12-01 |
 <!-- recent ends -->
 
 Most of my work sits in private client repositories, so the list above is the small public part.
