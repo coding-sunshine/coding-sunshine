@@ -34,6 +34,8 @@ The site is [wanderstacks.com](https://wanderstacks.com) and the code is in [cod
 
 ## Contribution graph
 
+<img src="assets/activity.svg" width="100%" alt="My contributions over the last 12 months: the total, the number of active days, the longest run of days in a row, and one bar per week">
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg">
   <img src="assets/snake.svg" width="100%" alt="Animation of a snake eating the squares of my GitHub contribution graph">

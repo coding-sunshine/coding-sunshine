@@ -19,6 +19,22 @@
     .name { fill: var(--ink); font-size: 50px; font-weight: 600; letter-spacing: -0.8px; }
     .claim { fill: var(--ink); font-size: 21px; font-weight: 500; }
     .facts { fill: var(--soft); font-size: 16px; }
+    .breathe { transform-box: fill-box; transform-origin: center; animation: breathe 3.2s ease-in-out infinite alternate; }
+    .trace { stroke-dasharray: 100; animation: trace 7s ease-in-out infinite; }
+    .bx { animation: bx 1.8s linear infinite; }
+    .by { animation: by 0.9s cubic-bezier(.2,.7,.5,1) infinite alternate; }
+    .bob { animation: bob 1.8s ease-in-out infinite alternate; }
+    .bob2 { animation-delay: -0.9s; }
+    .glow { animation: glow 2.6s ease-in-out infinite alternate; }
+    .rise { animation: rise 9s ease-in-out infinite alternate; }
+    @keyframes breathe { from { transform: scaleX(0.45); } to { transform: scaleX(1.25); } }
+    @keyframes trace { 0% { stroke-dashoffset: 100; } 45%, 80% { stroke-dashoffset: 0; } 100% { stroke-dashoffset: -100; } }
+    @keyframes bx { from { transform: translateX(0); } to { transform: translateX(78px); } }
+    @keyframes by { from { transform: translateY(0); } to { transform: translateY(-49px); } }
+    @keyframes bob { from { transform: translateY(1.5px); } to { transform: translateY(-3px); } }
+    @keyframes glow { from { opacity: 0.4; } to { opacity: 1; } }
+    @keyframes rise { from { transform: translateY(30px); } to { transform: translateY(0); } }
+    @media (prefers-reduced-motion: reduce) { .breathe, .trace, .bx, .by, .bob, .glow, .rise { animation: none; } }
     .deva { fill: var(--ink); font-size: 31px; font-family: "Kohinoor Devanagari", "Devanagari Sangam MN", "Nirmala UI", "Noto Serif Devanagari", "Noto Sans Devanagari", serif; }
   </style>
   <defs><clipPath id="floor"><rect x="0" y="0" width="1200" height="156"/></clipPath></defs>
@@ -27,7 +43,7 @@
   <text class="serif name" x="62" y="106">wanderstacks</text>
   <text class="sans claim" x="64" y="142">52 of the world's great libraries, 42 standing and 10 lost.</text>
   <text class="sans facts" x="64" y="170">134 public-domain books to read. 726 sourced facts. Six halls in 360 degrees.</text>
-  <g clip-path="url(#floor)"><circle class="sun" cx="998" cy="156" r="74"/></g>
+  <g clip-path="url(#floor)"><circle class="sun rise" cx="998" cy="156" r="74"/></g>
   <path class="s-ink" d="M826 42H1170M832 50H1164"/>
   <rect class="ink" x="845" y="126" width="6" height="30" rx="1"/><rect class="ink" x="852.4" y="133" width="5" height="23" rx="1"/><rect class="ink" x="858.8" y="122" width="6" height="34" rx="1"/><rect class="ink" x="866.1999999999999" y="130" width="5" height="26" rx="1"/><rect class="ink" x="872.5999999999999" y="125" width="6" height="31" rx="1"/><rect class="ink" x="909" y="126" width="6" height="30" rx="1"/><rect class="ink" x="916.4" y="133" width="5" height="23" rx="1"/><rect class="sun" x="922.8" y="122" width="6" height="34" rx="1"/><rect class="ink" x="930.1999999999999" y="130" width="5" height="26" rx="1"/><rect class="ink" x="936.5999999999999" y="125" width="6" height="31" rx="1"/><rect class="ink" x="973" y="126" width="6" height="30" rx="1"/><rect class="ink" x="980.4" y="133" width="5" height="23" rx="1"/><rect class="ink" x="986.8" y="122" width="6" height="34" rx="1"/><rect class="ink" x="994.1999999999999" y="130" width="5" height="26" rx="1"/><rect class="ink" x="1000.5999999999999" y="125" width="6" height="31" rx="1"/><rect class="sun" x="1037" y="126" width="6" height="30" rx="1"/><rect class="ink" x="1044.4" y="133" width="5" height="23" rx="1"/><rect class="ink" x="1050.8000000000002" y="122" width="6" height="34" rx="1"/><rect class="ink" x="1058.2000000000003" y="130" width="5" height="26" rx="1"/><rect class="ink" x="1064.6000000000004" y="125" width="6" height="31" rx="1"/><rect class="ink" x="1101" y="126" width="6" height="30" rx="1"/><rect class="ink" x="1108.4" y="133" width="5" height="23" rx="1"/><rect class="ink" x="1114.8000000000002" y="122" width="6" height="34" rx="1"/><rect class="ink" x="1122.2000000000003" y="130" width="5" height="26" rx="1"/><rect class="ink" x="1128.6000000000004" y="125" width="6" height="31" rx="1"/>
   <path class="s-ink" d="M838 156V88A24 24 0 0 1 886 88V156M902 156V88A24 24 0 0 1 950 88V156M966 156V88A24 24 0 0 1 1014 88V156M1030 156V88A24 24 0 0 1 1078 88V156M1094 156V88A24 24 0 0 1 1142 88V156"/>

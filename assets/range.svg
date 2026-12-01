@@ -19,13 +19,29 @@
     .name { fill: var(--ink); font-size: 50px; font-weight: 600; letter-spacing: -0.8px; }
     .claim { fill: var(--ink); font-size: 21px; font-weight: 500; }
     .facts { fill: var(--soft); font-size: 16px; }
+    .breathe { transform-box: fill-box; transform-origin: center; animation: breathe 3.2s ease-in-out infinite alternate; }
+    .trace { stroke-dasharray: 100; animation: trace 7s ease-in-out infinite; }
+    .bx { animation: bx 1.8s linear infinite; }
+    .by { animation: by 0.9s cubic-bezier(.2,.7,.5,1) infinite alternate; }
+    .bob { animation: bob 1.8s ease-in-out infinite alternate; }
+    .bob2 { animation-delay: -0.9s; }
+    .glow { animation: glow 2.6s ease-in-out infinite alternate; }
+    .rise { animation: rise 9s ease-in-out infinite alternate; }
+    @keyframes breathe { from { transform: scaleX(0.45); } to { transform: scaleX(1.25); } }
+    @keyframes trace { 0% { stroke-dashoffset: 100; } 45%, 80% { stroke-dashoffset: 0; } 100% { stroke-dashoffset: -100; } }
+    @keyframes bx { from { transform: translateX(0); } to { transform: translateX(78px); } }
+    @keyframes by { from { transform: translateY(0); } to { transform: translateY(-49px); } }
+    @keyframes bob { from { transform: translateY(1.5px); } to { transform: translateY(-3px); } }
+    @keyframes glow { from { opacity: 0.4; } to { opacity: 1; } }
+    @keyframes rise { from { transform: translateY(30px); } to { transform: translateY(0); } }
+    @media (prefers-reduced-motion: reduce) { .breathe, .trace, .bx, .by, .bob, .glow, .rise { animation: none; } }
     .deva { fill: var(--ink); font-size: 31px; font-family: "Kohinoor Devanagari", "Devanagari Sangam MN", "Nirmala UI", "Noto Serif Devanagari", "Noto Sans Devanagari", serif; }
   </style>
   <g transform="translate(0 0)">
     <rect class="card" x="1" y="1" width="178" height="198" rx="14"/>
     <g transform="translate(0 -6)">
       <text class="deva" x="90" y="94" text-anchor="middle">संस्कृतम्</text>
-      <path class="s-sun" d="M74 114H106"/></g>
+      <path class="s-sun breathe" d="M74 114H106"/></g>
     <text class="serif cap" x="90" y="158" text-anchor="middle">Sanskrit</text>
     <text class="sans sub" x="90" y="180" text-anchor="middle">study, and apps for it</text>
   </g>
@@ -33,7 +49,8 @@
     <rect class="card" x="1" y="1" width="178" height="198" rx="14"/>
     <g transform="translate(0 -6)">
       <path class="s-line" d="M30 40V128M26 84H156"/>
-      <path class="s-ink" d="M30 84C50 34 70 34 90 84S130 134 150 84"/>
+      <path class="s-line" d="M30 84C50 34 70 34 90 84S130 134 150 84"/>
+      <path class="s-ink trace" pathLength="100" d="M30 84C50 34 70 34 90 84S130 134 150 84"/>
       <circle class="sun" cx="60" cy="46.5" r="5.5"/>
       <circle class="ink" cx="120" cy="121.5" r="3.2"/></g>
     <text class="serif cap" x="90" y="158" text-anchor="middle">Mathematics</text>
@@ -47,7 +64,7 @@
       <circle class="ink" cx="27" cy="52" r="8" opacity="0.22"/>
       <circle class="ink" cx="52" cy="74" r="8" opacity="0.5"/>
       <ellipse class="ink" cx="62" cy="115.5" rx="12" ry="6.5"/>
-      <circle class="sun" cx="101" cy="51" r="10"/>
+      <g class="bx"><g class="by"><circle class="sun" cx="62" cy="100" r="10"/></g></g>
       <circle class="ink" cx="124.5" cy="74" r="8" opacity="0.5"/>
       <circle class="ink" cx="140" cy="112" r="8" opacity="0.22"/></g>
     <text class="serif cap" x="90" y="158" text-anchor="middle">Animation</text>
@@ -58,7 +75,7 @@
     <g transform="translate(0 -6)">
       <path class="s-ink" d="M48 122V72A42 42 0 0 1 132 72V122"/>
       <path class="s-line" d="M62 122V74A28 28 0 0 1 118 74V122M62 93H118"/>
-      <rect class="ink" x="68" y="74" width="5" height="18" rx="1"/><rect class="ink" x="75" y="78" width="5" height="14" rx="1"/><rect class="sun" x="82" y="72" width="6" height="20" rx="1"/><rect class="ink" x="90" y="76" width="5" height="16" rx="1"/><rect class="ink" x="97" y="74" width="5" height="18" rx="1"/><rect class="ink" x="104" y="79" width="5" height="13" rx="1"/><rect class="ink" x="68" y="101" width="6" height="19" rx="1"/><rect class="ink" x="76" y="104" width="5" height="16" rx="1"/><rect class="ink" x="83" y="100" width="5" height="20" rx="1"/><rect class="ink" x="96" y="103" width="6" height="17" rx="1"/><rect class="ink" x="104" y="100" width="5" height="20" rx="1"/>
+      <rect class="ink" x="68" y="74" width="5" height="18" rx="1"/><rect class="ink" x="75" y="78" width="5" height="14" rx="1"/><rect class="sun glow" x="82" y="72" width="6" height="20" rx="1"/><rect class="ink" x="90" y="76" width="5" height="16" rx="1"/><rect class="ink" x="97" y="74" width="5" height="18" rx="1"/><rect class="ink" x="104" y="79" width="5" height="13" rx="1"/><rect class="ink" x="68" y="101" width="6" height="19" rx="1"/><rect class="ink" x="76" y="104" width="5" height="16" rx="1"/><rect class="ink" x="83" y="100" width="5" height="20" rx="1"/><rect class="ink" x="96" y="103" width="6" height="17" rx="1"/><rect class="ink" x="104" y="100" width="5" height="20" rx="1"/>
       <path class="s-ink" d="M38 122H142"/></g>
     <text class="serif cap" x="90" y="158" text-anchor="middle">Libraries</text>
     <text class="sans sub" x="90" y="180" text-anchor="middle">52, rebuilt in a browser</text>
@@ -76,10 +93,10 @@
     <rect class="card" x="1" y="1" width="178" height="198" rx="14"/>
     <g transform="translate(0 -6)">
       <path class="s-line" d="M30 64H150M30 74H150M30 84H150M30 94H150M30 104H150"/>
-      <g class="ink"><ellipse cx="56" cy="99" rx="7.5" ry="5.5" transform="rotate(-20 56 99)"/><ellipse cx="88" cy="89" rx="7.5" ry="5.5" transform="rotate(-20 88 89)"/></g>
-      <ellipse class="sun" cx="122" cy="79" rx="7.5" ry="5.5" transform="rotate(-20 122 79)"/>
-      <path class="s-ink" d="M62.5 97V56M94.5 87V46M62.5 56L94.5 46M62.5 64L94.5 54"/>
-      <path class="s-sun" d="M128.5 77V40C134 46 140 48 139 58"/></g>
+      <g class="bob"><g class="ink"><ellipse cx="56" cy="99" rx="7.5" ry="5.5" transform="rotate(-20 56 99)"/><ellipse cx="88" cy="89" rx="7.5" ry="5.5" transform="rotate(-20 88 89)"/></g>
+      <path class="s-ink" d="M62.5 97V56M94.5 87V46M62.5 56L94.5 46M62.5 64L94.5 54"/></g>
+      <g class="bob bob2"><ellipse class="sun" cx="122" cy="79" rx="7.5" ry="5.5" transform="rotate(-20 122 79)"/>
+      <path class="s-sun" d="M128.5 77V40C134 46 140 48 139 58"/></g></g>
     <text class="serif cap" x="90" y="158" text-anchor="middle">Music</text>
     <text class="sans sub" x="90" y="180" text-anchor="middle">then languages and travel</text>
   </g>

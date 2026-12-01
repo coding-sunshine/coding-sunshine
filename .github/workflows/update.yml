@@ -21,8 +21,14 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            assets/snake.svg
-            assets/snake-dark.svg?palette=github-dark
+            assets/snake.svg?color_snake=#1c1917&color_dots=#efe7d6,#fbdc9a,#f8c255,#f5a524,#b8660a
+            assets/snake-dark.svg?color_snake=#f5f0e6&color_dots=#241f1b,#5a3c0c,#8f5d10,#c58215,#f5a524
+
+      - name: Draw the activity card
+        run: python3 scripts/build_activity.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_USER: ${{ github.repository_owner }}
 
       - name: Rewrite the live blocks in README.md
         run: python3 scripts/update_readme.py
