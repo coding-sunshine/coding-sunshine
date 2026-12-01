@@ -9,6 +9,9 @@ Some people need sunshine to work. Mine sits on the keyboard. Sunshine is my cat
 ## What I'm working on
 
 <!-- recent starts -->
+| Project | What it is | Built with | Last push |
+| --- | --- | --- | --- |
+| [wanderstacks](https://github.com/coding-sunshine/wanderstacks) | Walk the world's great libraries, standing and lost: 52 libraries on a globe, 360° halls, 134 public-domain books and IIIF manuscripts, every fact sourced. | TypeScript | 2026-11-13 |
 <!-- recent ends -->
 
 Most of my work sits in private client repositories, so the list above is the small public part.
@@ -34,4 +37,4 @@ Most of my work sits in private client repositories, so the list above is the sm
 
 I take on a small number of clients at a time. If you have a product that should be doing more with AI, [book a 30 minute call](https://calendly.com/hardsshah/30mins) or find me on [LinkedIn](https://www.linkedin.com/in/hardsshah/).
 
-<sub>This page updates itself every six hours. <!-- updated starts --><!-- updated ends --></sub>
+<sub>This page updates itself every six hours. <!-- updated starts -->Last run 2026-12-01.<!-- updated ends --></sub>
