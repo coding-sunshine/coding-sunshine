@@ -86,7 +86,7 @@ def draw(f):
     desc = (
         f'{f["total"]:,} contributions in the last 12 months, on {f["active"]} days. '
         f'Longest run {f["streak"]} days in a row. Busiest day of the week: {f["weekday"]}. '
-        f'A bar chart shows one bar per week; the busiest week had {peak}.'
+        f'A bar chart shows one bar for each week; the busiest week had {peak}.'
     )
     return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 200" role="img" aria-labelledby="t d">
   <title id="t">Contributions in the last 12 months</title>
@@ -99,7 +99,7 @@ def draw(f):
   <text class="sans facts" x="64" y="172">Longest run: {f["streak"]} days in a row. Busiest on {f["weekday"]}s.</text>
   {"".join(bars)}
   <path class="base" d="M{left - 8} {base + 5}H{end + 2:.0f}"/>
-  <text class="sans note" x="{left - 8}" y="{base + 27}">one bar per week</text>
+  <text class="sans note" x="{left - 8}" y="{base + 27}">one bar for each week</text>
   <text class="sans note" x="{end + 2:.0f}" y="{base + 27}" text-anchor="end">busiest week: {peak:,}</text>
 </svg>
 """

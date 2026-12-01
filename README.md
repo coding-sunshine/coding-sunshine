@@ -34,7 +34,7 @@ The site is [wanderstacks.com](https://wanderstacks.com) and the code is in [cod
 
 ## Contribution graph
 
-<img src="assets/activity.svg" width="100%" alt="My contributions over the last 12 months: the total, the number of active days, the longest run of days in a row, and one bar per week">
+<img src="assets/activity.svg" width="100%" alt="My contributions over the last 12 months: the total, the number of active days, the longest run of days in a row, and one bar for each week">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg">
