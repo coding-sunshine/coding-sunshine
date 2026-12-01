@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-labelledby="t d">
+  <title id="t">Hardik Shah, Fractional CTO in Melbourne</title>
+  <desc id="d">I retrofit AI into the product you already run. 18+ years building software. Grew an engineering team from 2 to 35+. Maths degree, animation diploma, Sanskrit apps, and 52 great libraries rebuilt in a browser. Sunshine the cat sits on a keyboard in front of a low sun.</desc>
+  <style>
+    :root { --bg: #fbf7ef; --ink: #1c1917; --soft: #57534e; --line: #e2d9c8; --sun: #f5a524; --label: #a8500a; --fur: #1c1917; --key: #fbf7ef; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #14110f; --ink: #f5f0e6; --soft: #b5ada0; --line: #2e2823; --sun: #f5a524; --label: #fbbf24; --fur: #14110f; --key: #14110f; }
+    }
+    .sans { font-family: ui-sans-serif, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .serif { font-family: ui-serif, "New York", "Iowan Old Style", "Palatino Linotype", Georgia, serif; }
+    .card { fill: var(--bg); stroke: var(--line); }
+    .label { fill: var(--label); font-size: 19px; font-weight: 600; letter-spacing: 3.2px; }
+    .name { fill: var(--ink); font-size: 66px; font-weight: 600; letter-spacing: -1px; }
+    .claim { fill: var(--ink); font-size: 27px; font-weight: 500; }
+    .facts { fill: var(--soft); font-size: 18px; }
+    .rule { fill: var(--sun); }
+    .sun { fill: var(--sun); }
+    .halo { fill: none; stroke: var(--line); stroke-width: 1.5; }
+    .desk { stroke: var(--line); stroke-width: 2; stroke-linecap: round; }
+    .board { fill: var(--ink); }
+    .keys { fill: var(--key); }
+    .fur { fill: var(--fur); }
+    .whisker { fill: none; stroke: var(--fur); stroke-width: 1.4; stroke-linecap: round; }
+    .leg { fill: none; stroke: var(--sun); stroke-width: 1.6; stroke-linecap: round; opacity: 0.5; }
+    .tail { fill: none; stroke: var(--fur); stroke-width: 13; stroke-linecap: round; transform-origin: 1036px 230px; animation: wag 3.6s ease-in-out infinite; }
+    .eyes { fill: var(--sun); transform-origin: 990px 134px; animation: blink 6s infinite; }
+    .pupil { fill: var(--fur); }
+    .caption { fill: var(--soft); font-size: 15px; font-style: italic; }
+    @keyframes wag { 0%, 100% { transform: rotate(-4deg); } 50% { transform: rotate(6deg); } }
+    @keyframes blink { 0%, 46%, 50%, 100% { transform: scaleY(1); } 48% { transform: scaleY(0.08); } }
+    @media (prefers-reduced-motion: reduce) { .tail, .eyes { animation: none; } }
+  </style>
+  <defs>
+    <clipPath id="above-desk"><rect x="0" y="0" width="1200" height="250"/></clipPath>
+  </defs>
+
+  <rect class="card" x="1" y="1" width="1198" height="298" rx="18"/>
+
+  <!-- words -->
+  <text class="sans label" x="64" y="76">FRACTIONAL CTO · MELBOURNE</text>
+  <text class="serif name" x="61" y="146">Hardik Shah</text>
+  <text class="sans claim" x="64" y="194">I retrofit AI into the product you already run.</text>
+  <rect class="rule" x="64" y="213" width="40" height="3" rx="1.5"/>
+  <text class="sans facts" x="64" y="243">18+ years building software. Grew an engineering team from 2 to 35+.</text>
+  <text class="sans facts" x="64" y="268">Maths degree. Animation diploma. Sanskrit apps. 52 great libraries, rebuilt in a browser.</text>
+
+  <!-- low sun behind the desk -->
+  <g clip-path="url(#above-desk)">
+    <circle class="halo" cx="990" cy="170" r="150"/>
+    <circle class="sun" cx="990" cy="170" r="116"/>
+  </g>
+  <line class="desk" x1="812" y1="250" x2="1168" y2="250"/>
+
+  <!-- keyboard -->
+  <rect class="board" x="902" y="238" width="176" height="12" rx="3"/>
+  <g class="keys">
+    <rect x="909" y="242" width="9" height="3.5" rx="1"/><rect x="922" y="242" width="9" height="3.5" rx="1"/><rect x="935" y="242" width="9" height="3.5" rx="1"/>
+    <rect x="948" y="242" width="9" height="3.5" rx="1"/><rect x="961" y="242" width="9" height="3.5" rx="1"/><rect x="974" y="242" width="35" height="3.5" rx="1"/>
+    <rect x="1013" y="242" width="9" height="3.5" rx="1"/><rect x="1026" y="242" width="9" height="3.5" rx="1"/><rect x="1039" y="242" width="9" height="3.5" rx="1"/>
+    <rect x="1052" y="242" width="9" height="3.5" rx="1"/><rect x="1065" y="242" width="7" height="3.5" rx="1"/>
+  </g>
+
+  <!-- Sunshine, sitting on it -->
+  <path class="tail" d="M1034 230C1066 234 1084 214 1074 188"/>
+  <g class="fur">
+    <path d="M966 158C946 176 932 206 936 228C937 235 942 238 950 238L1030 238C1038 238 1043 235 1044 228C1048 206 1034 176 1014 158Z"/>
+    <path d="M956 136C956 116 970 106 990 106C1010 106 1024 116 1024 136C1024 154 1010 164 990 164C970 164 956 154 956 136Z"/>
+    <path d="M958 128C954 108 955 92 959 80C972 86 984 98 991 109Z"/>
+    <path d="M1022 128C1026 108 1025 92 1021 80C1008 86 996 98 989 109Z"/>
+  </g>
+  <path class="whisker" d="M959 143L934 139M959 149L935 153M1021 143L1046 139M1021 149L1045 153"/>
+  <path class="leg" d="M980 212V236M1000 212V236"/>
+  <g class="eyes">
+    <ellipse cx="976" cy="134" rx="6.2" ry="7.6"/>
+    <ellipse cx="1004" cy="134" rx="6.2" ry="7.6"/>
+    <ellipse class="pupil" cx="976" cy="134" rx="1.7" ry="6"/>
+    <ellipse class="pupil" cx="1004" cy="134" rx="1.7" ry="6"/>
+  </g>
+  <path class="sun" d="M986.6 144.5h6.8l-3.4 3.8z"/>
+
+  <text class="serif caption" x="990" y="277" text-anchor="middle">Sunshine</text>
+</svg>
