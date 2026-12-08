@@ -5,6 +5,7 @@ Reads the last year of daily contribution counts through the GitHub GraphQL
 API and writes one SVG card in the same style as the header. If the API call
 fails, the existing file is left alone.
 """
+import utils.session
 import datetime
 import json
 import os
