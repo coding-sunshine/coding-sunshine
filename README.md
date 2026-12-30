@@ -1,8 +1,8 @@
-<img src="assets/header.svg" width="100%" alt="Hardik Shah, Fractional CTO in Melbourne. I retrofit AI into the product you already run. 18+ years building software.">
+<img src="assets/header.svg" width="100%" alt="Hardik Shah, Fractional CTO in Melbourne. I retrofit AI into the product you already run. 20+ years building software.">
 
 I am a fractional CTO. I retrofit AI into the product you already run, without a rewrite. I'm based in Melbourne, Australia.
 
-Before this I co-founded an engineering firm and ran it as it grew from 2 engineers to 35+. I have been building software for 18+ years, so I have been the person who writes the code, the person who hires the people who write it, and the person who explains the bill.
+Before this I co-founded an engineering firm and ran it as it grew from 2 engineers to 35+. I have been building software for 20+ years, so I have been the person who writes the code, the person who hires the people who write it, and the person who explains the bill.
 
 Some people need sunshine to work. Mine sits on the keyboard. Sunshine is my cat, and the handle is named after the real boss.
 
@@ -29,7 +29,7 @@ Most of my work sits in private client repositories, so the list above is the sm
 
 Most of that meets in the same project.
 
-<a href="https://wanderstacks.com"><img src="assets/wanderstacks.svg" width="100%" alt="wanderstacks, a side project: 52 of the world's great libraries, 42 standing and 10 lost, rebuilt in a browser. 134 public-domain books to read, 726 sourced facts, six halls in 360 degrees."></a>
+<a href="https://wanderstacks.com"><img src="assets/wanderstacks.svg" width="100%" alt="wanderstacks, a side project: 52 of the world's great libraries, 42 standing and 10 lost, rebuilt in a browser. 145 public-domain books to read, 726 sourced facts, six halls in 360 degrees."></a>
 
 The site is [wanderstacks.com](https://wanderstacks.com) and the code is in [coding-sunshine/wanderstacks](https://github.com/coding-sunshine/wanderstacks).
 

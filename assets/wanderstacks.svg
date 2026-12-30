@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 200" role="img" aria-labelledby="t d">
   <title id="t">wanderstacks, a side project</title>
-  <desc id="d">52 of the world's great libraries, 42 standing and 10 lost, rebuilt in a browser. 134 public-domain books to read, 726 sourced facts, six halls in 360 degrees. An arcade of five arches with books on the floor of each, in front of a low sun.</desc>
+  <desc id="d">52 of the world's great libraries, 42 standing and 10 lost, rebuilt in a browser. 145 public-domain books to read, 726 sourced facts, six halls in 360 degrees. An arcade of five arches with books on the floor of each, in front of a low sun.</desc>
   <style>
     :root { --bg: #fbf7ef; --ink: #1c1917; --soft: #57534e; --line: #e2d9c8; --sun: #f5a524; --label: #a8500a; }
     @media (prefers-color-scheme: dark) {
@@ -42,7 +42,7 @@
   <text class="sans label" x="64" y="52">SIDE PROJECT · NO CLIENT ASKED FOR IT</text>
   <text class="serif name" x="62" y="106">wanderstacks</text>
   <text class="sans claim" x="64" y="142">52 of the world's great libraries, 42 standing and 10 lost.</text>
-  <text class="sans facts" x="64" y="170">134 public-domain books to read. 726 sourced facts. Six halls in 360 degrees.</text>
+  <text class="sans facts" x="64" y="170">145 public-domain books to read. 726 sourced facts. Six halls in 360 degrees.</text>
   <g clip-path="url(#floor)"><circle class="sun rise" cx="998" cy="156" r="74"/></g>
   <path class="s-ink" d="M826 42H1170M832 50H1164"/>
   <rect class="ink" x="845" y="126" width="6" height="30" rx="1"/><rect class="ink" x="852.4" y="133" width="5" height="23" rx="1"/><rect class="ink" x="858.8" y="122" width="6" height="34" rx="1"/><rect class="ink" x="866.1999999999999" y="130" width="5" height="26" rx="1"/><rect class="ink" x="872.5999999999999" y="125" width="6" height="31" rx="1"/><rect class="ink" x="909" y="126" width="6" height="30" rx="1"/><rect class="ink" x="916.4" y="133" width="5" height="23" rx="1"/><rect class="sun" x="922.8" y="122" width="6" height="34" rx="1"/><rect class="ink" x="930.1999999999999" y="130" width="5" height="26" rx="1"/><rect class="ink" x="936.5999999999999" y="125" width="6" height="31" rx="1"/><rect class="ink" x="973" y="126" width="6" height="30" rx="1"/><rect class="ink" x="980.4" y="133" width="5" height="23" rx="1"/><rect class="ink" x="986.8" y="122" width="6" height="34" rx="1"/><rect class="ink" x="994.1999999999999" y="130" width="5" height="26" rx="1"/><rect class="ink" x="1000.5999999999999" y="125" width="6" height="31" rx="1"/><rect class="sun" x="1037" y="126" width="6" height="30" rx="1"/><rect class="ink" x="1044.4" y="133" width="5" height="23" rx="1"/><rect class="ink" x="1050.8000000000002" y="122" width="6" height="34" rx="1"/><rect class="ink" x="1058.2000000000003" y="130" width="5" height="26" rx="1"/><rect class="ink" x="1064.6000000000004" y="125" width="6" height="31" rx="1"/><rect class="ink" x="1101" y="126" width="6" height="30" rx="1"/><rect class="ink" x="1108.4" y="133" width="5" height="23" rx="1"/><rect class="ink" x="1114.8000000000002" y="122" width="6" height="34" rx="1"/><rect class="ink" x="1122.2000000000003" y="130" width="5" height="26" rx="1"/><rect class="ink" x="1128.6000000000004" y="125" width="6" height="31" rx="1"/>

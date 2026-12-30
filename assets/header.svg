@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-labelledby="t d">
   <title id="t">Hardik Shah, Fractional CTO in Melbourne</title>
-  <desc id="d">I retrofit AI into the product you already run. 18+ years building software. Grew an engineering team from 2 to 35+. Maths degree, animation diploma, Sanskrit apps, and 52 great libraries rebuilt in a browser. Sunshine the cat sits on a keyboard in front of a low sun.</desc>
+  <desc id="d">I retrofit AI into the product you already run. 20+ years building software. Grew an engineering team from 2 to 35+. Maths degree, animation diploma, Sanskrit apps, and 52 great libraries rebuilt in a browser. Sunshine the cat sits on a keyboard in front of a low sun.</desc>
   <style>
     :root { --bg: #fbf7ef; --ink: #1c1917; --soft: #57534e; --line: #e2d9c8; --sun: #f5a524; --label: #a8500a; --fur: #1c1917; --key: #fbf7ef; }
     @media (prefers-color-scheme: dark) {
@@ -41,7 +41,7 @@
   <text class="serif name" x="61" y="146">Hardik Shah</text>
   <text class="sans claim" x="64" y="194">I retrofit AI into the product you already run.</text>
   <rect class="rule" x="64" y="213" width="40" height="3" rx="1.5"/>
-  <text class="sans facts" x="64" y="243">18+ years building software. Grew an engineering team from 2 to 35+.</text>
+  <text class="sans facts" x="64" y="243">20+ years building software. Grew an engineering team from 2 to 35+.</text>
   <text class="sans facts" x="64" y="268">Maths degree. Animation diploma. Sanskrit apps. 52 great libraries, rebuilt in a browser.</text>
 
   <!-- low sun behind the desk -->
